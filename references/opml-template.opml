@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>OPML 测试用例模板</title>
+    <dateCreated>2026-04-07T18:00:00+08:00</dateCreated>
+    <ownerName>test-case-generator</ownerName>
+  </head>
+  <body>
+    <outline text="测试用例模板">
+      <outline text="一、状态测试用例">
+        <outline text="1.1 正常状态">
+          <outline text="ST-001 正常状态 - 可执行操作">
+            <outline text="前置条件：系统处于正常状态">
+            </outline>
+            <outline text="操作步骤">
+              <outline text="执行操作"/>
+              <outline text="保存"/>
+            </outline>
+            <outline text="预期结果：操作成功">
+            </outline>
+            <outline text="优先级：P0">
+            </outline>
+          </outline>
+        </outline>
+        <outline text="1.2 异常状态">
+          <outline text="ST-011 异常状态 - 禁止操作">
+            <outline text="前置条件：系统处于异常状态">
+            </outline>
+            <outline text="操作步骤">
+              <outline text="尝试执行操作"/>
+            </outline>
+            <outline text="预期结果：操作被禁止，提示错误信息">
+            </outline>
+            <outline text="优先级：P0">
+            </outline>
+          </outline>
+        </outline>
+      </outline>
+      <outline text="二、校验测试用例">
+        <outline text="2.1 输入校验">
+          <outline text="IV-001 必填字段校验">
+            <outline text="前置条件：打开表单">
+            </outline>
+            <outline text="操作步骤">
+              <outline text="不填写必填字段"/>
+              <outline text="点击保存"/>
+            </outline>
+            <outline text="预期结果：保存失败，提示必填字段">
+            </outline>
+            <outline text="优先级：P0">
+            </outline>
+          </outline>
+        </outline>
+      </outline>
+    </outline>
+  </body>
+</opml>

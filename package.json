@@ -1,0 +1,47 @@
+{
+  "name": "test-case-generator-opml",
+  "version": "2.0.0",
+  "description": "生成详细的 OPML 格式测试用例，支持产品需求文档转测试用例、功能测试用例生成、边界条件测试用例生成。输出格式严格遵循 OPML 2.0 标准，兼容 XMind 等思维导图工具。",
+  "author": "EconomistAI",
+  "license": "MIT",
+  "keywords": [
+    "test-case",
+    "opml",
+    "xmind",
+    "testing",
+    "quality-assurance",
+    "test-automation"
+  ],
+  "main": "SKILL.md",
+  "engines": {
+    "openclaw": ">=2026.4.0"
+  },
+  "capabilities": [
+    "file_write",
+    "file_read",
+    "message_send",
+    "feishu_doc"
+  ],
+  "config": {
+    "output_format": "opml",
+    "output_dir": "/root/.openclaw/workspace/test-cases",
+    "min_quality_score": 80.0,
+    "max_cases_per_request": 200,
+    "timeout_seconds": 180
+  },
+  "files": [
+    "SKILL.md",
+    "ARCHITECTURE.md",
+    "INSTALL-GUIDE.md",
+    "README-DISTRIBUTION.md",
+    "references/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/economist-ai/test-case-generator-opml"
+  },
+  "homepage": "https://github.com/economist-ai/test-case-generator-opml#readme",
+  "bugs": {
+    "url": "https://github.com/economist-ai/test-case-generator-opml/issues"
+  }
+}

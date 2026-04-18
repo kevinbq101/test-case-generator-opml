@@ -1,0 +1,52 @@
+# OpenClaw skill
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test output
+test-output/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build output
+dist/
+build/
+*.egg-info/
+
+# Environment
+.env
+.venv
+venv/
+ENV/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OpenClaw specific
+.output/
+.cache/
